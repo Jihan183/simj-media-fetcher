@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.py[cod]
+*.bak.*
+*.bak.ico
+*.bak.py
+dist/
+build/
+*.spec
+history.json
+Downloads/
